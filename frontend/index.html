@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice Order Agent (Demo)</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <div class="card">
+        <h1>Voice Order Status Agent</h1>
+        <p>Try: <b>“Where is my order ORD123?”</b></p>
+
+        <div class="row">
+            <button id="startBtn">Start Listening</button>
+            <button id="stopBtn" disabled>Stop</button>
+        </div>
+
+        <div class="row">
+            <input id="textInput" placeholder="Type here (optional)..." />
+            <button id="sendBtn">Send</button>
+        </div>
+
+        <h3>You said</h3>
+        <pre id="you"></pre>
+
+        <h3>Agent replied</h3>
+        <pre id="agent"></pre>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>

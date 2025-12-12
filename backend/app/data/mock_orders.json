@@ -1,0 +1,28 @@
+[
+  {
+    "order_id": "ORD123",
+    "customer_phone": "+923001112233",
+    "customer_email": "test@example.com",
+    "status": "Shipped",
+    "carrier": "DHL",
+    "tracking_number": "DHL998877",
+    "eta": "2025-12-15",
+    "last_update": "2025-12-12",
+    "items": [
+      { "name": "Wireless Headphones", "qty": 1 }
+    ]
+  },
+  {
+    "order_id": "ORD555",
+    "customer_phone": "+923009998877",
+    "customer_email": "buyer@example.com",
+    "status": "Processing",
+    "carrier": null,
+    "tracking_number": null,
+    "eta": "2025-12-18",
+    "last_update": "2025-12-12",
+    "items": [
+      { "name": "USB-C Cable", "qty": 2 }
+    ]
+  }
+]
